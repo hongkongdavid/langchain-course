@@ -22,7 +22,8 @@ def search(query: str) -> str:
     return tavily.search(query=query)
 
 
-llm = ChatDeepSeek(model="deepseek-reasoner")
+# llm = ChatDeepSeek(model="deepseek-reasoner")
+llm = ChatDeepSeek(model="deepseek-chat")
 tools = [search]
 agent = create_agent(model=llm,tools=tools)
 
